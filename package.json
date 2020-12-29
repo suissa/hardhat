@@ -34,7 +34,8 @@
     "clean": "wsrun --exclude-missing clean",
     "test": "node scripts/run-tests.js",
     "lint": "wsrun --exclude-missing --serial lint",
-    "lint:fix": "wsrun --exclude-missing --stages lint:fix"
+    "lint:fix": "wsrun --exclude-missing --stages lint:fix",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {}
 }
