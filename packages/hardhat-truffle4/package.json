@@ -41,11 +41,11 @@
     "@types/fs-extra": "^5.1.0",
     "@types/glob": "^7.1.1",
     "hardhat": "^2.0.0",
-    "web3": "^0.20.0"
+    "web3": "^4.16.0"
   },
   "peerDependencies": {
     "@nomiclabs/hardhat-web3-legacy": "^2.0.0",
     "hardhat": "^2.0.0",
-    "web3": "^0.20.0"
+    "web3": "^4.16.0"
   }
 }
